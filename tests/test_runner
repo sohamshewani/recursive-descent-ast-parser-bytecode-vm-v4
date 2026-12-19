@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# Run parser tests
+cmake -E chdir tests ./parser_test
+
+# Run AST Node tests
+cmake -E chdir tests ./ast_node_test
+
+# Run Bytecode tests
+cmake -E chdir tests ./bytecode_test
+
+# Run VM tests
+cmake -E chdir tests ./vm_test
